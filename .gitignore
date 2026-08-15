@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.ipynb_checkpoints/
+
+# Environments / secrets
+.env
+*.env
+.env.*
+
+# Model weights
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Data
+/data/
+data/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
